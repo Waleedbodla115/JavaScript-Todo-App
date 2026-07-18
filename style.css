@@ -1,0 +1,133 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+
+body{
+
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#f5f8ff;
+
+}
+
+
+
+.todo-container{
+
+    background:white;
+    width:400px;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 20px #ccc;
+
+}
+
+
+
+h1{
+
+    text-align:center;
+    color:#0d47a1;
+    margin-bottom:25px;
+
+}
+
+
+
+.input-box{
+
+    display:flex;
+    gap:10px;
+
+}
+
+
+
+input{
+
+    flex:1;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:5px;
+    font-size:16px;
+
+}
+
+
+
+button{
+
+    padding:12px 20px;
+    background:#0d47a1;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+
+}
+
+
+
+button:hover{
+
+    background:black;
+
+}
+
+
+
+ul{
+
+    list-style:none;
+    margin-top:25px;
+
+}
+
+
+
+li{
+
+    background:#f1f5ff;
+    padding:12px;
+    margin-bottom:10px;
+    border-radius:8px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+}
+
+
+
+.delete-btn{
+
+    background:red;
+    padding:6px 10px;
+    border-radius:5px;
+
+}
+
+
+
+@media(max-width:500px){
+
+    .todo-container{
+
+        width:90%;
+
+    }
+
+
+    .input-box{
+
+        flex-direction:column;
+
+    }
+
+}
